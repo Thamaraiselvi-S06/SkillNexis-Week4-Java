@@ -1,0 +1,33 @@
+# JAVA INTERNSHIP – WEEK 4 FINAL REPORT
+
+## 1. Introduction
+This week, I learned Java Collections, HashMap, ArrayList, Sorting, and File Handling.
+
+## 2. Tasks Completed
+
+**Task 1 – ArrayList**
+Created a program to store and display student names using ArrayList.
+
+**Task 2 – HashMap**
+Implemented a HashMap to store student roll numbers and names.
+
+**Task 3 – Collections**
+Created a program to sort numbers using Collections.sort().
+
+**Task 4 – Mini Project**
+Developed a Mini Library Management System using OOP concepts and File Handling.
+
+## 3. Technologies Used
+- Java
+- VS Code
+- Java Collections Framework
+- File Handling
+
+## 4. Learning Outcomes
+- Learned ArrayList and HashMap.
+- Understood Collections and Sorting.
+- Practiced Object-Oriented Programming.
+- Learned how to write data into a text file.
+
+## 5. Conclusion
+Successfully completed all Week 4 tasks and the Mini Library Management System using Java.
